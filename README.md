@@ -1,6 +1,6 @@
 # Kingys Functional Backpack Mod (Wearable Bag for Jason & Lucia)
 
-**[⬇️ Download Kingys.Functional.Backpack.V1.0.zip](https://github.com/Kingy420/kingys-functional-backpack/releases/latest)** · Version 1.0 · [gta6-mods.fr page](https://gta6-mods.fr/en/kingys-functional-backpack-mod-wearable-bag-for-jason-lucia/) · [YouTube](https://www.youtube.com/@officialkingyy)
+**[⬇️ Download Kingys.Functional.Backpack.V1.0.zip](https://github.com/Kingy420/kingys-functional-backpack/releases/latest)** · Version 1.0 · [Mod page](https://gta6-mods.fr/en/kingys-functional-backpack-mod-wearable-bag-for-jason-lucia/) · [YouTube](https://www.youtube.com/@officialkingyy)
 
 ![Kingys Functional Backpack Mod (Wearable Bag for Jason & Lucia)](screenshots/01.webp)
 
@@ -9,7 +9,7 @@ A CAR BOOT YOU WEAR ON YOUR BACK. THE GAME'S OWN RUCKSACK, WITH REAL SHOULDER ST
 **Kingys Functional Backpack: take your stash everywhere.**  
 Store your guns, vests and ammo, change into your saved outfits anywhere, and drop the bag wherever you like. It stays there until somebody picks it up. Jason and Lucia each get their own.
 
-⚠️ This mod is designed to work on a NON-OFFICIAL port of GTA VI on PC. It may be unstable or not work properly.
+⚠️ This mod is designed to work on a NON-OFFICIAL PC port. It may be unstable or not work properly.
 
 **What's in the bag**
 - 🔫 **Weapons:** holds 5 guns. Put them in and take them out whenever you want.
@@ -54,7 +54,7 @@ Using Grand Theft Star Wars 6 too? Its menu also opens with LB + D-pad Up on a c
 
 ## Requirements
 
-GTA VI PC (game version 1.0.2.1) and an ASI loader with Kerosene's ViceHook (https://github.com/ACDevkit/Kerosene), e.g. VODKA.
+The PC port (game version 1.0.2.1) and an ASI loader with Kerosene's ViceHook (https://github.com/ACDevkit/Kerosene), e.g. VODKA.
 
 No game files are included or changed.
 
@@ -94,4 +94,4 @@ SHA-256: 7b5b1c6377f9afae60d5ca45e16cfbc4a5f30d788fcc7472413694005814d472
 
 ---
 
-This is a fan-made mod. It is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. No game files are included. AI was partly used to make this mod.
+This is a fan-made mod. It is not affiliated with or endorsed by the game's developer or publisher. No game files are included. AI was partly used to make this mod.
