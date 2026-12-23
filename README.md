@@ -80,17 +80,27 @@ SHA-256: 7b5b1c6377f9afae60d5ca45e16cfbc4a5f30d788fcc7472413694005814d472
 
 ## Screenshots
 
-![Screenshot 2](screenshots/02.webp)
+![It really works](screenshots/02.webp)
 
-![Screenshot 3](screenshots/03.webp)
+![5 guns, 3 vests, 3 ammo packs](screenshots/03.webp)
 
-![Screenshot 4](screenshots/04.webp)
+![New outfit, same street](screenshots/04.webp)
 
-![Screenshot 5](screenshots/05.webp)
+![Drop it anywhere](screenshots/05.webp)
 
-![Screenshot 6](screenshots/06.webp)
+![It stays with your stuff in it](screenshots/06.webp)
 
-![Screenshot 7](screenshots/07.webp)
+![One bag each](screenshots/07.webp)
+
+![Or just steal theirs](screenshots/08.webp)
+
+![Free at the bag shop](screenshots/09.webp)
+
+![Mouse and keyboard](screenshots/10.webp)
+
+![Or a controller](screenshots/11.webp)
+
+![Set it up your way](screenshots/12.webp)
 
 ---
 
