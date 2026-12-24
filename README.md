@@ -1,6 +1,6 @@
 # Kingys Functional Backpack Mod (Wearable Bag for Jason & Lucia)
 
-**[⬇️ Download Kingys.Functional.Backpack.V1.0.zip](https://github.com/Kingy420/kingys-functional-backpack/releases/latest)** · Version 1.0 · [Mod page](https://gta6-mods.fr/en/kingys-functional-backpack-mod-wearable-bag-for-jason-lucia/) · [YouTube](https://www.youtube.com/@officialkingyy)
+**[⬇️ Download Kingys.Functional.Backpack.V1.0.1.zip](https://github.com/Kingy420/kingys-functional-backpack/releases/latest)** · Version 1.0.1 · [Mod page](https://gta6-mods.fr/en/kingys-functional-backpack-mod-wearable-bag-for-jason-lucia/) · [YouTube](https://www.youtube.com/@officialkingyy)
 
 ![Kingys Functional Backpack Mod (Wearable Bag for Jason & Lucia)](screenshots/01.webp)
 
@@ -35,6 +35,12 @@ Look for the pink marker near the Spire Theatre. The backpack is free, vests are
 - A clean mouse and keyboard screen with drag and drop, and a separate controller screen.
 - Full settings menu: rebind the keys and controller combos, adjust how the bag sits on your back, allow melee weapons, hide the bag and more.
 
+**What's new in V1.0.1**
+- Every gun you carry shows up in the list with its real name, without needing any other mod. Add-on weapons show their names too.
+- Backspace goes back and closes the menus, like Esc.
+- Esc no longer opens the pause menu when you close the settings.
+- Updating: copy over Backpack.asi. Your bags and settings stay as they are.
+
 ## Controls
 
 The open, settings and interact controls can be changed in the settings menu.
@@ -48,7 +54,7 @@ The open, settings and interact controls can be changed in the settings menu.
 | Mouse, arrow keys or D-pad | Move |
 | Enter (controller: A) | Select |
 | Right-click (controller: Y) | Rename an outfit |
-| Esc (controller: B) | Back / close |
+| Esc or Backspace (controller: B) | Back / close |
 
 Using Grand Theft Star Wars 6 too? Its menu also opens with LB + D-pad Up on a controller, so change one of them in its settings.
 
@@ -62,7 +68,7 @@ No game files are included or changed.
 
 1. Install VODKA (or another ASI loader) with Kerosene's ViceHook and check it works in game.
 2. Close the game.
-3. Extract Kingys.Functional.Backpack.V1.0.zip.
+3. Extract Kingys.Functional.Backpack.V1.0.1.zip.
 4. Copy these three into your mods folder (the one with ViceHook.dll in it): Backpack.asi, Backpack.ini and the Backpack folder.
 5. Start the game, go to the pink marker near the Spire Theatre and press E to get your backpack.
 6. Press F2 to open it.
@@ -76,7 +82,7 @@ Problems? Send ViceHook.log from your mods folder.
 Made by Kingy420 - https://www.youtube.com/@officialkingyy  
 Uses MIT licensed code from Kerosene (ACDevkit and contributors) and ViceHook (Ethan Aldrich).
 
-SHA-256: 7b5b1c6377f9afae60d5ca45e16cfbc4a5f30d788fcc7472413694005814d472
+SHA-256: 64d76f1f5e797cedd852597981c878a7b7cccd555f5ebde5c16e7580fc5e4d09
 
 ## Screenshots
 
